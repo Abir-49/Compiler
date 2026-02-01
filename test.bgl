@@ -1,0 +1,42 @@
+# Variable declarations
+dhori shonkha x = 5
+dhori doshomic pi = 3.14
+dhori Doshomic bigPi = 3.1415926535
+dhori lekha naam = "Abir"
+dhori jachai pass = true
+dhori okkhor ch = 'A'
+# Function declaration
+kaj jog(a, b):
+ferot a + b
+___
+# Using if-else
+jodi x > 5 tahole:
+Console_log()
+dekhao ("x boro")
+nahole:
+dekhao ("x choto")
+___
+# Range-based for loop
+ghoro i 1 theke 5:
+dekhao (i)
+jodi i == 3 tahole:
+sesh
+___
+# While loop
+jotokkhon x < 10:
+x = x + 1
+dekhao (x)
+___
+# Array example
+dhori thala shonkha nums
+nums[0] = 10
+nums[1] = 20
+ghoro i 0 theke 1:
+dekhao( nums[i])
+___
+# Built-in functions
+lekha s = "BANGLANG"
+lekha s1 = Ultao(s)
+dekhao( s1)
+dekhao (("Hello World")
+Console_log()
