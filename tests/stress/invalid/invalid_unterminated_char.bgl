@@ -1,0 +1,3 @@
+# Unterminated char should fail
+
+dhori okkhor c = 'x

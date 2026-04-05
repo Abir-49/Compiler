@@ -1,0 +1,57 @@
+# Showcase: core + statistics + graph features
+
+dhori shonkha x = 5
+dhori doshomic y = 2.5
+dhori lekha s = "BANGLANG"
+dhori jachai ok = true
+dhori okkhor ch = 'Z'
+
+dhori thala shonkha arr = [1, 2, 3]
+arr[1] = 9
+dhori shonkha v = arr[1]
+
+dhori doshomic avg = gor(arr)
+dhori shonkha total = jogfol(arr)
+dhori shonkha cnt = gonona(arr)
+dhori shonkha med = modhyok(arr)
+dhori shonkha mode = procholok(arr)
+dhori shonkha rng = shima(arr)
+dhori doshomic var = bichyuti(arr)
+
+dhori bindu p = bindu(10, 20)
+dhori chitra canvas = chitra(640, 480)
+
+akao rekha(p, p)
+akao borgo(p, 5)
+akao britto(p, 3)
+akao ayoto(p, p, "nil")
+
+kaj add(a, b):
+    ferot a + b
+___
+
+jodi x >= 5 tahole:
+    dekhao("x high")
+nahole:
+    dekhao("x low")
+___
+
+ghoro i 1 theke 3 dhap 1:
+    dekhao(i)
+___
+
+jotokkhon x < 7:
+    x = x + 1
+    dekhao(x)
+___
+
+lekha rev = Ultao(s)
+dekhao(rev)
+dekhao(v)
+dekhao(avg)
+dekhao(total)
+dekhao(cnt)
+dekhao(med)
+dekhao(mode)
+dekhao(rng)
+dekhao(var)

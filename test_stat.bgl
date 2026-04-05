@@ -1,0 +1,18 @@
+# Testing Statistical Keywords in Banglang-Stat
+dhori thala shonkha marks = [80, 90, 70, 100, 85]
+
+# Using the new keywords
+dhori doshomic avg = gor(marks)
+dhori shonkha total = jogfol(marks)
+dhori shonkha count = gonona(marks)
+dhori shonkha m = modhyok(marks)
+dhori shonkha p = procholok(marks)
+dhori shonkha s = shima(marks)
+dhori doshomic b = bichyuti(marks)
+
+dekhao("Mean: ")
+dekhao(avg)
+dekhao("Sum: ")
+dekhao(total)
+dekhao("Count: ")
+dekhao(count)

@@ -1,0 +1,34 @@
+# Testing Nested Loops and Ifs in Banglang
+
+dhori shonkha i = 0
+dhori shonkha j = 0
+
+jotokkhon i < 3:
+    dekhao("Outer loop: ")
+    dekhao(i)
+    
+    j = 0
+    jotokkhon j < 2:
+        dekhao("Inner loop: ")
+        dekhao(j)
+        
+        jodi i == j tahole:
+            dekhao("i equals j")
+        nahole:
+            dekhao("i not equals j")
+        ___
+        
+        j = j + 1
+    ___
+    
+    i = i + 1
+___
+
+# Nested if test
+jodi i > 0 tahole:
+    jodi i > 5 tahole:
+        dekhao("i is very big")
+    nahole:
+        dekhao("i is small but positive")
+    ___
+___

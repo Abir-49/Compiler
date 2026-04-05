@@ -1,0 +1,10 @@
+# Graph extension usage
+
+dhori bindu p1 = bindu(10, 20)
+dhori bindu p2 = bindu(30, 40)
+dhori chitra c = chitra(640, 480)
+
+akao rekha(p1, p2)
+akao borgo(p1, 15)
+akao britto(p2, 10)
+akao ayoto(p1, p2, "nil")

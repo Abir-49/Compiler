@@ -1,0 +1,7 @@
+# For loop with explicit step
+
+dhori shonkha i = 0
+
+ghoro i 1 theke 5 dhap 2:
+    dekhao(i)
+___

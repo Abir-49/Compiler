@@ -1,0 +1,11 @@
+# Arrays: empty/non-empty and indexing
+
+dhori thala shonkha arr = [10, 20, 30]
+dhori thala shonkha empty = []
+dhori shonkha i = 1
+
+dhori shonkha v = arr[i]
+arr[0] = 99
+
+dekhao(v)
+dekhao(arr[i])

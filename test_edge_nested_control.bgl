@@ -1,0 +1,28 @@
+# Edge: deeply nested loops and if/else with break/continue
+
+dhori shonkha i = 0
+dhori shonkha j = 0
+dhori shonkha k = 0
+
+jotokkhon i < 2:
+    j = 0
+    jotokkhon j < 3:
+        k = 0
+        jotokkhon k < 2:
+            jodi i == j tahole:
+                dekhao("hit")
+            nahole:
+                dekhao("miss")
+            ___
+            jodi k == 1 tahole:
+                sesh
+            ___
+            k = k + 1
+        ___
+        jodi j == 1 tahole:
+            cholte_thako
+        ___
+        j = j + 1
+    ___
+    i = i + 1
+___

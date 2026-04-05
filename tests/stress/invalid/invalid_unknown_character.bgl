@@ -1,0 +1,4 @@
+# Unknown character should fail
+
+dhori shonkha x = 1
+@

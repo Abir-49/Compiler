@@ -1,0 +1,7 @@
+# Escaped string/char literals
+
+dhori lekha s = "line1\nline2\t\"quoted\""
+dhori okkhor c = '\\'
+
+dekhao(s)
+dekhao(c)

@@ -1,0 +1,10 @@
+# Minimal valid program
+
+dhori shonkha x = 1
+dhori doshomic y = 2.5
+dhori lekha msg = "ok"
+dhori jachai jacchai_flag = true
+
+dekhao(x)
+dekhao(y)
+dekhao(msg)

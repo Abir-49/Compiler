@@ -1,0 +1,7 @@
+# Edge: escaped literals
+
+dhori lekha s = "line1\nline2\t\"quoted\""
+dhori okkhor q = '\\'
+
+dekhao(s)
+dekhao(q)

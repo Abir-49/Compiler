@@ -1,0 +1,18 @@
+# Statistical extension usage
+
+dhori thala shonkha nums = [1, 2, 2, 4]
+dhori shonkha total = jogfol(nums)
+dhori shonkha count = gonona(nums)
+dhori doshomic avg = gor(nums)
+dhori shonkha mid = modhyok(nums)
+dhori shonkha mode = procholok(nums)
+dhori shonkha rng = shima(nums)
+dhori doshomic var = bichyuti(nums)
+
+dekhao(total)
+dekhao(count)
+dekhao(avg)
+dekhao(mid)
+dekhao(mode)
+dekhao(rng)
+dekhao(var)

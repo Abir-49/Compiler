@@ -1,0 +1,5 @@
+# Missing 'theke' in for statement should fail
+
+ghoro i 1 5:
+    dekhao(i)
+___

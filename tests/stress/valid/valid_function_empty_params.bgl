@@ -1,0 +1,8 @@
+# Function with empty parameter list
+
+kaj ping():
+    ferot 1
+___
+
+dhori shonkha a = 5
+dekhao(a)

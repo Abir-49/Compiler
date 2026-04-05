@@ -1,0 +1,22 @@
+# Testing Graph Keywords in Banglang-Graph
+
+# Define a canvas
+dhori chitra c = chitra(800, 600)
+
+# Define some coordinates
+dhori bindu p1 = bindu(100, 100)
+dhori bindu p2 = bindu(200, 200)
+
+# Define color
+dhori rong red = "lal"
+
+# Draw shapes
+akao rekha(p1, p2)
+akao borgo(p1, 50)
+akao britto(p2, 30)
+akao ayoto(p1, p2, "nil")
+
+# Combining with statistics
+dhori thala shonkha marks = [10, 20, 30, 40]
+dhori shonkha avg = gor(marks)
+akao britto(bindu(avg, avg), 10)

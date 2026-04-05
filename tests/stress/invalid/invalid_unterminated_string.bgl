@@ -1,0 +1,3 @@
+# Unterminated string should fail
+
+dhori lekha s = "never closes

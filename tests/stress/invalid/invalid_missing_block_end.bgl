@@ -1,0 +1,4 @@
+# Missing block end should fail
+
+jodi true tahole:
+    dekhao("oops")

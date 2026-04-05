@@ -1,0 +1,4 @@
+# Missing comma in graph call should fail
+
+dhori bindu p = bindu(1, 2)
+akao rekha(p p)

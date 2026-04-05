@@ -1,0 +1,338 @@
+# Comprehensive Banglang Compiler Test
+# Demonstrates all major features with nested structures
+
+# ========================================
+# SECTION 1: Variable Declarations & Literals
+# ========================================
+dekhao("=== SECTION 1: Variables & Literals ===")
+dhori shonkha num = 42
+dhori doshomic pi = 3.14159
+dhori lekha greeting = "Hello Banglang"
+dhori jachai flag = true
+dhori okkhor letter = 'B'
+
+dekhao(num)
+dekhao(pi)
+dekhao(greeting)
+dekhao(flag)
+dekhao(letter)
+
+# ========================================
+# SECTION 2: Arithmetic Operations
+# ========================================
+dekhao("=== SECTION 2: Arithmetic ===")
+dhori shonkha a = 10
+dhori shonkha b = 3
+dhori shonkha sum = a + b
+dhori shonkha diff = a - b
+dhori shonkha prod = a * b
+dhori shonkha quot = a / b
+
+dekhao(sum)
+dekhao(diff)
+dekhao(prod)
+dekhao(quot)
+
+# ========================================
+# SECTION 3: Comparison Operators
+# ========================================
+dekhao("=== SECTION 3: Comparisons ===")
+jodi a > b tahole:
+    dekhao("a is greater than b")
+___
+
+jodi a <= b tahole:
+    dekhao("a is less or equal to b")
+nahole:
+    dekhao("a is greater than b (confirmed)")
+___
+
+jodi a != b tahole:
+    dekhao("a is not equal to b")
+___
+
+jodi a == 10 tahole:
+    dekhao("a equals 10")
+___
+
+# ========================================
+# SECTION 4: Nested If-Else Conditions
+# ========================================
+dekhao("=== SECTION 4: Nested Conditions ===")
+dhori shonkha score = 85
+
+jodi score >= 90 tahole:
+    dekhao("Grade: A")
+nahole:
+    jodi score >= 80 tahole:
+        dekhao("Grade: B")
+        jodi score >= 85 tahole:
+            dekhao("High B!")
+        nahole:
+            dekhao("Low B!")
+        ___
+    nahole:
+        jodi score >= 70 tahole:
+            dekhao("Grade: C")
+        nahole:
+            dekhao("Grade: F")
+        ___
+    ___
+___
+
+# ========================================
+# SECTION 5: Simple While Loop
+# ========================================
+dekhao("=== SECTION 5: While Loop ===")
+dhori shonkha counter = 1
+
+jotokkhon counter <= 3:
+    dekhao("While counter: ")
+    dekhao(counter)
+    counter = counter + 1
+___
+
+# ========================================
+# SECTION 6: Simple For Loop
+# ========================================
+dekhao("=== SECTION 6: For Loop ===")
+ghoro i 1 theke 5:
+    dekhao("For loop i: ")
+    dekhao(i)
+___
+
+# ========================================
+# SECTION 7: For Loop with Step
+# ========================================
+dekhao("=== SECTION 7: For Loop with Step ===")
+ghoro j 1 theke 10 dhap 2:
+    dekhao("Step loop j: ")
+    dekhao(j)
+___
+
+# ========================================
+# SECTION 8: Arrays and Indexing
+# ========================================
+dekhao("=== SECTION 8: Arrays ===")
+dhori thala shonkha numbers = [10, 20, 30, 40, 50]
+dhori shonkha first = numbers[0]
+dhori shonkha second = numbers[1]
+
+dekhao("Array[0]: ")
+dekhao(first)
+dekhao("Array[1]: ")
+dekhao(second)
+
+numbers[2] = 99
+dekhao("Modified Array[2]: ")
+dekhao(numbers[2])
+
+# ========================================
+# SECTION 9: Nested Loops
+# ========================================
+dekhao("=== SECTION 9: Nested Loops ===")
+dhori shonkha x = 0
+dhori shonkha y = 0
+
+jotokkhon x < 3:
+    dekhao("Outer x: ")
+    dekhao(x)
+    y = 0
+    jotokkhon y < 2:
+        dekhao("  Inner y: ")
+        dekhao(y)
+        y = y + 1
+    ___
+    x = x + 1
+___
+
+# ========================================
+# SECTION 10: Nested Loop with Conditions
+# ========================================
+dekhao("=== SECTION 10: Nested Loop + Conditions ===")
+ghoro p 1 theke 4:
+    dekhao("Outer p: ")
+    dekhao(p)
+    ghoro q 1 theke 3:
+        jodi p == q tahole:
+            dekhao("  p equals q: ")
+            dekhao(p)
+        nahole:
+            dekhao("  p not equals q (pair): ")
+            dekhao(p)
+            dekhao(q)
+        ___
+    ___
+___
+
+# ========================================
+# SECTION 11: Break (sesh) in Loop
+# ========================================
+dekhao("=== SECTION 11: Break Control (sesh) ===")
+dhori shonkha k = 0
+jotokkhon k < 10:
+    jodi k == 5 tahole:
+        dekhao("Breaking at k: ")
+        dekhao(k)
+        sesh
+    ___
+    dekhao("Loop k: ")
+    dekhao(k)
+    k = k + 1
+___
+
+# ========================================
+# SECTION 12: Continue (cholte_thako) in Loop
+# ========================================
+dekhao("=== SECTION 12: Continue Control (cholte_thako) ===")
+ghoro m 1 theke 7:
+    jodi m == 4 tahole:
+        dekhao("Skipping m: ")
+        dekhao(m)
+        cholte_thako
+    ___
+    dekhao("Processing m: ")
+    dekhao(m)
+___
+
+# ========================================
+# SECTION 13: Complex Nested with Break/Continue
+# ========================================
+dekhao("=== SECTION 13: Complex Nested ===")
+dhori shonkha outer = 0
+jotokkhon outer < 3:
+    dekhao("OUTER: ")
+    dekhao(outer)
+    dhori shonkha inner = 0
+    jotokkhon inner < 4:
+        jodi inner == 1 tahole:
+            dekhao("  Skip inner 1")
+            inner = inner + 1
+            cholte_thako
+        ___
+        jodi inner == 3 tahole:
+            dekhao("  Break at inner 3")
+            sesh
+        ___
+        dekhao("  INNER: ")
+        dekhao(inner)
+        inner = inner + 1
+    ___
+    outer = outer + 1
+___
+
+# ========================================
+# SECTION 14: Functions
+# ========================================
+dekhao("=== SECTION 14: Functions ===")
+kaj multiply(a, b):
+    ferot a * b
+___
+
+kaj greet(name):
+    ferot name
+___
+
+# ========================================
+# SECTION 15: Statistics Functions
+# ========================================
+dekhao("=== SECTION 15: Statistics ===")
+dhori thala shonkha data = [5, 10, 15, 20, 25]
+
+dhori doshomic average = gor(data)
+dhori shonkha total = jogfol(data)
+dhori shonkha count = gonona(data)
+dhori shonkha median = modhyok(data)
+dhori shonkha mode_val = procholok(data)
+dhori shonkha range_val = shima(data)
+dhori doshomic variance = bichyuti(data)
+
+dekhao("Average (gor): ")
+dekhao(average)
+dekhao("Total (jogfol): ")
+dekhao(total)
+dekhao("Count (gonona): ")
+dekhao(count)
+dekhao("Median (modhyok): ")
+dekhao(median)
+dekhao("Mode (procholok): ")
+dekhao(mode_val)
+dekhao("Range (shima): ")
+dekhao(range_val)
+dekhao("Variance (bichyuti): ")
+dekhao(variance)
+
+# ========================================
+# SECTION 16: String Manipulation
+# ========================================
+dekhao("=== SECTION 16: String Functions ===")
+dhori lekha original = "BANGLANG"
+dhori lekha reversed = Ultao(original)
+dekhao("Original: ")
+dekhao(original)
+dekhao("Reversed (Ultao): ")
+dekhao(reversed)
+
+# ========================================
+# SECTION 17: Graph/Geometry Keywords
+# ========================================
+dekhao("=== SECTION 17: Graph Extension ===")
+dhori bindu p1 = bindu(10, 20)
+dhori bindu p2 = bindu(50, 60)
+dhori chitra canvas = chitra(800, 600)
+dhori rong red = "red"
+
+dekhao("Point 1 created")
+dekhao("Point 2 created")
+dekhao("Canvas created")
+
+akao rekha(p1, p2)
+akao borgo(p1, 25)
+akao britto(p2, 15)
+akao ayoto(p1, p2, red)
+
+dekhao("Graph operations completed")
+
+# ========================================
+# SECTION 18: Escaped Literals
+# ========================================
+dekhao("=== SECTION 18: Escaped Literals ===")
+dhori lekha multiline = "Line1\nLine2\tTabbed"
+dhori okkhor quote_char = '\''
+dhori okkhor backslash_char = '\\'
+
+dekhao(multiline)
+dekhao("Quote char: ")
+dekhao(quote_char)
+dekhao("Backslash char: ")
+dekhao(backslash_char)
+
+# ========================================
+# SECTION 19: Boolean Expressions
+# ========================================
+dekhao("=== SECTION 19: Booleans & Logic ===")
+dhori jachai bool1 = true
+dhori jachai bool2 = false
+
+jodi bool1 ebong bool1 tahole:
+    dekhao("true AND true = true")
+___
+
+jodi bool1 othoba bool2 tahole:
+    dekhao("true OR false = true")
+___
+
+jodi bool1 tahole:
+    jodi bool2 tahole:
+        dekhao("Both true")
+    nahole:
+        dekhao("Only bool1 is true (nested)")
+    ___
+___
+
+# ========================================
+# SECTION 20: Final Summary
+# ========================================
+dekhao("=== FINAL SUMMARY ===")
+dekhao("All features tested successfully!")
+dekhao("Test completed.")

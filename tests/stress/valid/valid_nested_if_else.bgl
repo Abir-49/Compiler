@@ -1,0 +1,14 @@
+# Nested if/else valid structure
+
+dhori shonkha a = 2
+dhori shonkha b = 3
+
+jodi a < b tahole:
+    jodi b >= 3 tahole:
+        dekhao("inner-then")
+    nahole:
+        dekhao("inner-else")
+    ___
+nahole:
+    dekhao("outer-else")
+___

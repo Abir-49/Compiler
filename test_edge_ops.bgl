@@ -1,0 +1,16 @@
+# Edge: comparison operators
+
+dhori shonkha a = 5
+dhori shonkha b = 8
+
+jodi a != b tahole:
+    dekhao("a != b")
+___
+
+jodi a <= b tahole:
+    dekhao("a <= b")
+___
+
+jodi b >= a tahole:
+    dekhao("b >= a")
+___

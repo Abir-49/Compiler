@@ -1,0 +1,20 @@
+# Generated parser/lexer sources
+banglang.tab.c
+banglang.tab.h
+lex.yy.c
+
+# Build outputs
+banglang_compiler
+banglang_compiler.exe
+banglang_lexer
+banglang_lexer.exe
+
+# Runtime-generated helper files
+banglang_runtime_generated.py
+
+# Local test/output artifacts
+_out_*.txt
+neo_test.bgl
+
+# Python virtual environments
+.venv/
